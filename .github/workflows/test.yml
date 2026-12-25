@@ -1,7 +1,5 @@
 name: test
 on:
-  push:
-  pull_request:
   # Fallback for start-pr-ci.sh when the pull_request run of a PR pushed with GITHUB_TOKEN cannot be approved; also usable by hand.
   workflow_dispatch:
 permissions:

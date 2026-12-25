@@ -1,6 +1,5 @@
 name: performance
 on:
-  pull_request:
   workflow_dispatch:
     inputs:
       base_ref:

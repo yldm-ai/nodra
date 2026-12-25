@@ -22,7 +22,7 @@ Callback failures follow the boundary that owns the callback. Store mutation, se
 
 ## Deprecation and release checks
 
-Deprecations name the replacement and remain in Go documentation. Removal requires a major version or the next planned breaking release, an entry in the changelog, and a migration example when the change affects normal use. Every release must pass the public API comparison, independent consumer build, race tests, vet, lint, module tidy check, and the supported MyGo version checks in CI.
+Deprecations name the replacement and remain in Go documentation. Removal requires a major version or the next planned breaking release, an entry in the changelog, and a migration example when the change affects normal use. Every release must pass the public API comparison, independent consumer build, race tests, vet, lint, module tidy check, and the supported MyGo version checks; the release workflow does not run or wait for them, so run them before merging the release pull request.
 
 The module follows Go module major-version rules. A future v2 module will use a `/v2` module path; v1 keeps the current `github.com/yldm-tech/nodra` path. Applications should pin a release and avoid depending on unexported fields or generated DevTools assets.
 
